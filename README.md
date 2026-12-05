@@ -1,4 +1,4 @@
-# The World in One Day — Friday, 5 December 2026
+# The World in One Day — Saturday, 5 December 2026
 
 [![make.fun bounty](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205)
 [![rank](https://make.fun/badge/news-image-20261205/xinyao904575755-lang/news-image-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205)
